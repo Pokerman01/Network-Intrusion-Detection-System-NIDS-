@@ -1,0 +1,13 @@
+# Python virtual environment and bytecode caches
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Local editor, AI tools, and old design drafts
+.agents/
+.claude/
+.vscode/
+CLAUDE.md
+prototypes/
